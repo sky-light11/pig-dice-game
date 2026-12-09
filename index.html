@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pig Dice Game</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+  </head>
+
+  <body>
+    <div class="main">
+      <h1>Pig Dice Game</h1>
+      <hr />
+      <p><strong>Goal</strong>: Be the first to 100 points.</p>
+      <strong>Actions</strong>
+      <ul>
+        <li>
+          <strong>ROLL</strong>: Add roll number to current turn points. Roll of
+          "1" ends turn and forfeots turn points.
+        </li>
+        <li>
+          <strong>HOLD</strong>: Ends turn and adds turn points to total game
+          points.
+        </li>
+      </ul>
+      <div id="p1">
+        <div id="green1">
+          <p>PLAYER 1</p>
+          <p>Total Points <span id="totalPoints1"></span></p>
+        </div>
+        <hr />
+        <p>Turn Points: <span id="rollCount1"></span></p>
+        <img id="img1" src="img/dice6.png" alt="dice6" />
+        <p><button id="roll1">Roll</button> <button id="hold1">Hold</button></p>
+      </div>
+      <div id="p2">
+        <div id="green2">
+          <p>PLAYER 2</p>
+          <p>Total Points <span id="totalPoints2"></span></p>
+        </div>
+        <hr />
+        <p>Turn Points: <span id="rollCount2"></span></p>
+        <img id="img2" src="img/dice6.png" alt="dice6" />
+        <p>
+          <button id="roll2" disabled>Roll</button>
+          <button id="hold2" disabled>Hold</button>
+        </p>
+      </div>
+      <p class="b"><button id="reset">Reset</button></p>
+      <p class="w"><em id="win"></em></p>
+    </div>
+  </body>
+</html>
