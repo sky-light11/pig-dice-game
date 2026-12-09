@@ -114,7 +114,7 @@ function totalPoints(totalPoints) {
   document.getElementById(totalPoints).innerHTML = totalNum + turnPoint;
   totalNum = +document.getElementById(totalPoints).innerHTML;
   turnPoint = 0;
-  if (totalNum >= 10) {
+  if (totalNum >= 100) {
     document.getElementById("roll1").disabled = true;
     document.getElementById("hold1").disabled = true;
     document.getElementById("roll2").disabled = true;
